@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meet CricPower: thoughtfully made cricket balls and gloves for your next big innings."
+    />
+    <meta name="theme-color" content="#111311" />
+    <title>CricPower — Made for the next big innings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>BUILT FOR THE GAME</span>
+      <span class="announcement-divider" aria-hidden="true"></span>
+      <span>Find your next match-day essential</span>
+      <a href="#shop">Shop the collection <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <button class="icon-button mobile-menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+        </button>
+        <a class="wordmark" href="#" aria-label="CricPower home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>CRIC<span class="wordmark-accent">POWER</span></span>
+        </a>
+        <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+          <a class="nav-link active" href="#shop">Shop all</a>
+          <a class="nav-link" href="#shop" data-filter-link="Balls">Cricket balls</a>
+          <a class="nav-link" href="#shop" data-filter-link="Gloves">Gloves</a>
+          <a class="nav-link" href="#story">Our game</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button search-toggle" id="searchToggle" aria-label="Search products">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4.5 4.5" /></svg>
+          </button>
+          <button class="icon-button wishlist-header" id="wishlistToggle" aria-label="Show wishlisted products">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 8.7c0 4.1-8.2 10.1-8.2 10.1S3.8 12.8 3.8 8.7a4.4 4.4 0 0 1 8.2-2.2 4.4 4.4 0 0 1 8.2 2.2Z" /></svg>
+            <span class="action-count" id="wishlistCount" hidden>0</span>
+          </button>
+          <button class="cart-button" id="cartToggle" aria-label="Open shopping bag">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1.2 12H3.8L5 8Z" /><path d="M9 9V6a3 3 0 0 1 6 0v3" /></svg>
+            <span class="cart-label">Bag</span>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+      <div class="search-panel" id="searchPanel" hidden>
+        <label for="searchInput">Find your next essential</label>
+        <div class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" /><path d="m16 16 4.5 4.5" /></svg>
+          <input id="searchInput" type="search" placeholder="Search balls, gloves..." autocomplete="off" />
+          <button id="clearSearch" type="button">Clear</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> THE GAME, YOUR WAY</p>
+          <h1 id="heroTitle">Ready when<br />the moment <em>calls.</em></h1>
+          <p class="hero-copy">Gear made for long days in the middle, last-over nerves, and every moment in between.</p>
+          <a class="button button-lime" href="#shop">Explore the collection <span aria-hidden="true">↗</span></a>
+          <div class="hero-footnote"><span class="hero-footnote-number">01</span><span>MADE TO PLAY. BUILT TO LAST.</span></div>
+        </div>
+        <div class="hero-side-note">CRICKET IS A FEELING <span>— CRICPOWER</span></div>
+        <div class="hero-pagination" aria-hidden="true"><span class="pagination-current"></span><span></span><span></span></div>
+      </section>
+
+      <section class="trust-strip" aria-label="CricPower values">
+        <div><span class="trust-icon">✳</span><span>Made for match day</span></div>
+        <span class="trust-divider" aria-hidden="true"></span>
+        <div><span class="trust-icon">◈</span><span>Craft at every seam</span></div>
+        <span class="trust-divider" aria-hidden="true"></span>
+        <div><span class="trust-icon">↗</span><span>Play your own game</span></div>
+      </section>
+
+      <section class="shop-section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> GEAR UP</p>
+            <h2>For the love<br class="mobile-break" /> of the game<span class="heading-period">.</span></h2>
+          </div>
+          <p class="section-intro">The essentials for your next innings.<br />Pick your gear and get out there.</p>
+        </div>
+        <div class="shop-toolbar">
+          <div class="filter-tabs" role="group" aria-label="Filter products">
+            <button class="filter-button selected" data-filter="All" aria-pressed="true">All gear <span id="allGearCount">05</span></button>
+            <button class="filter-button" data-filter="Balls" aria-pressed="false">Cricket balls</button>
+            <button class="filter-button" data-filter="Gloves" aria-pressed="false">Gloves</button>
+          </div>
+          <p class="results-count" id="resultsCount">Showing 5 essentials</p>
+        </div>
+        <div class="product-grid" id="productGrid" aria-live="polite"></div>
+        <div class="no-results" id="noResults" hidden>
+          <span class="no-results-icon">⌕</span>
+          <h3>No gear found</h3>
+          <p>Try a different search or browse the full collection.</p>
+          <button class="text-button" id="resetFilters">See all gear <span aria-hidden="true">↗</span></button>
+        </div>
+      </section>
+
+      <section class="manifesto" id="story">
+        <div class="manifesto-image" role="img" aria-label="A cricket ground ready for the next innings">
+          <div class="manifesto-image-caption">EVERY BALL HAS A STORY</div>
+        </div>
+        <div class="manifesto-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> OUR GAME</p>
+          <h2>More than<br />what's in your<br /><em>kit bag.</em></h2>
+          <p>It's the early starts. The last ball. The team that feels like family. CricPower is for everyone who knows cricket is never just a game.</p>
+          <a class="text-button" href="#shop">Find your gear <span aria-hidden="true">↗</span></a>
+          <span class="manifesto-watermark" aria-hidden="true">CP</span>
+        </div>
+      </section>
+
+      <section class="closing-banner">
+        <div class="closing-mark" aria-hidden="true">CP<span>®</span></div>
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT INNINGS STARTS HERE</p>
+          <h2>Get out there.</h2>
+        </div>
+        <a class="button button-dark" href="#shop">Shop CricPower <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a class="wordmark footer-wordmark" href="#">
+            <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span>CRIC<span class="wordmark-accent">POWER</span></span>
+          </a>
+          <p>For the love of the game.<br />For every player, every innings.</p>
+        </div>
+        <div class="footer-links">
+          <div><p class="footer-heading">EXPLORE</p><a href="#shop">Shop all</a><a href="#shop" data-filter-link="Balls">Cricket balls</a><a href="#shop" data-filter-link="Gloves">Gloves</a></div>
+          <div><p class="footer-heading">THE BRAND</p><a href="#story">Our game</a><a href="#shop">The collection</a><button type="button" class="footer-manage" id="manageProducts">Manage products</button></div>
+          <div class="footer-newsletter">
+            <p class="footer-heading">STAY IN THE GAME</p>
+            <p>New gear, fresh stories. Straight to your inbox.</p>
+            <form id="newsletterForm">
+              <label class="sr-only" for="newsletterEmail">Email address</label>
+              <input id="newsletterEmail" type="email" placeholder="Your email address" required />
+              <button type="submit" aria-label="Subscribe to newsletter">↗</button>
+            </form>
+            <p class="newsletter-message" id="newsletterMessage" aria-live="polite"></p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> CRICPOWER. MADE FOR THE GAME.</span><a href="#top" id="backToTop">BACK TO TOP ↑</a><span>PRICING SHARED ON REQUEST</span></div>
+    </footer>
+
+    <dialog class="manager-dialog" id="productManager" aria-labelledby="managerTitle">
+      <div class="manager-header">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> YOUR STOREFRONT</p><h2 id="managerTitle">Manage products</h2><p class="manager-subtitle">Add products and photos, or update your collection. Changes are saved on this device.</p></div>
+        <button class="icon-button" id="closeManager" type="button" aria-label="Close product manager"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      </div>
+      <div class="manager-layout">
+        <form class="product-form" id="productForm">
+          <h3 id="productFormTitle">Add a product</h3>
+          <label for="productName">Product name <span>*</span></label>
+          <input id="productName" name="name" type="text" maxlength="80" placeholder="e.g. Match Day Leather Ball" required />
+          <div class="form-row">
+            <div><label for="productCategory">Category</label><select id="productCategory" name="category"><option value="Balls">Cricket balls</option><option value="Gloves">Gloves</option><option value="Accessories">Accessories</option></select></div>
+            <div><label for="productPrice">Price in ₹ <span class="optional">(optional)</span></label><input id="productPrice" name="price" type="number" min="0" step="1" placeholder="On request" /></div>
+          </div>
+          <label for="productDescription">Short description</label>
+          <textarea id="productDescription" name="description" rows="3" maxlength="160" placeholder="What makes this product special?"></textarea>
+          <label for="productTag">Product badge <span class="optional">(optional)</span></label>
+          <input id="productTag" name="tag" type="text" maxlength="30" placeholder="NEW ARRIVAL" />
+          <label class="upload-label" for="productImage">Product image <span class="optional">(optional)</span></label>
+          <div class="upload-control"><input id="productImage" name="image" type="file" accept="image/*" /><span>Choose an image from your device. Square photos work best.</span></div>
+          <div class="image-preview" id="imagePreview" hidden><img id="imagePreviewImg" alt="Selected product preview" /><button id="removeImage" type="button" aria-label="Remove selected image">Remove image</button></div>
+          <p class="form-error" id="productFormError" role="alert"></p>
+          <div class="form-actions"><button class="button button-lime" id="saveProduct" type="submit">Add product <span aria-hidden="true">↗</span></button><button class="text-button" id="cancelEdit" type="button" hidden>Cancel edit</button></div>
+        </form>
+        <section class="manage-list-section" aria-label="Your products">
+          <div class="manage-list-heading"><h3>Your products</h3><span id="manageProductCount">0 items</span></div>
+          <div class="manage-list" id="manageProductList"></div>
+        </section>
+      </div>
+    </dialog>
+
+    <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+    <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+      <div class="drawer-header">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> YOUR SELECTION</p><h2>Your bag <span id="drawerItemCount">(0)</span></h2></div>
+        <button class="icon-button close-drawer" id="closeCart" aria-label="Close shopping bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="empty-cart" id="emptyCart"><span class="empty-bag-icon">↗</span><h3>Your next innings<br />starts with the right gear.</h3><button class="button button-lime" id="startShopping">Explore the collection <span aria-hidden="true">↗</span></button></div>
+      <div class="drawer-footer" id="drawerFooter" hidden><p>Pricing and availability are shared on request.</p><a href="#shop" class="button button-dark" id="continueShopping">Continue exploring <span aria-hidden="true">↗</span></a></div>
+    </aside>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
